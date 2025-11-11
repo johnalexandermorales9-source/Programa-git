@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <title>Entrada y Salida</title>
+    <link href="16- SalidaExistente.css" rel="stylesheet">
+    
+    
+   
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Entrada y Salida de Ingredientes</h2>
+        
+        <label for="ingrediente">Ingredxientes </label>
+        <select id="ingrediente" name="ingrediente">
+          
+            <option>Harina</option>
+            <option>Huevo</option>
+            <option>Leche</option>
+            <option>Azucar5</option>
+          
+        </select>
+
+        <label for="cantidad">Cantidad</label>
+        <input type="number" id="cantidad" name="cantidad" min="1" placeholder="ingresar cantidad">
+
+        <div class="acciones">
+            
+            <button onclick="registrar (entrada)">Registrar Entrada</button>
+            <button onclick="registrar (salida)">Registrar Salida</button>
+
+        </div>
+
+        <a href="menu-principal">Volcer al Menu Princial</a>
+
+    </div>
+
+    <script>
+
+        function registrar(tipo) {
+
+            const ingrediente=document.getElementById("ingrediente").value;
+            const cantidad=document.getElementById("cantidad").value;
+
+            if (cantidad <=0 || cantidad === "") {
+                alert("Por favor. ingrese una cantidad valida ");
+                return;
+            }
+
+            alert(`Se ha registrado una ${tipo === 'entrada' ? 'ENTRADA' : 'SALIDA'} de ${cantidad} unidades de "${ingrediente}".`);
+
+        }
+
+
+
+    </script>
+</body>
+</html>

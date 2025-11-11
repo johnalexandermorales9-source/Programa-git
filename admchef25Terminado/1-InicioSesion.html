@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+     <meta charset="UTF-8">
+     <title>Inicio de Sesion</title>
+     <link href="1-InicioSesion.css" rel="stylesheet">
+  </head>   
+    
+  
+  <body>
+      
+        <h1 style="color: white;"> Inicio de Sesion</h1>
+      
+      <main>
+      
+          <img src="logoChef.PNG" alt="logoChef"s
+          
+        <div class="form-container">
+       
+               <form action="/login" method="post">
+
+                   <label for="usuario">Usuario:</label><br>
+                   <input type="text" id="usuario" name="usuario" required><br><br>
+  
+                   <label form="contrasena">Contraseña:</label><br>
+                   <input type="password" id="contrasena" name="contrasena" required><br><br>
+          
+                   <button type="submit">Ingresar</button>
+
+                </form>
+          
+               <div class="extra-links">
+            
+          
+                <a href="2-OlvidoContrasena.html">¿olvido su contraseña?</a><br>
+                <a href="3-CrearUsuarioNuevo.html">Crear usario nuevo</a>
+
+              </div>
+        </div>
+       
+      </main>
+
+      <script>
+           
+           const usuario = [
+
+           { usuario: "samuelusuario", contrasena: "1234"},
+           { usuario: admin, contrasena: "admin1234" }
+
+           ];
+
+           function validarLogin(event) {
+            event.preventDefault();
+
+            const user = document.getElementById("usuario").value;
+            const pass = document.getElementById("contrasena").value;
+
+            const usuarioValido = usuarios.find(u => u.usuario === user &&
+            u.contrasena === pass);
+
+
+            if (usuarioValido) {
+
+              window.location.href = "Menu_Principal.html";
+            } else {
+
+              alert ("Usuario o contraseña incorrectos");
+            }
+
+           }
+    
+
+
+      </script>
+  
+  
+  
+  
+  
+  </body>
+
+  
+    
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>Cantidad Actual</title>
+    <link href="15- CantidadActual.css" rel="stylesheet">
+    
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Actualizar Cantidad Actual</h2>
+        <form action="/guardar-cantiadad" method="post">
+
+          <label for="ingrediente">Ingrediente</label>
+          <input type="text" id="ingrediente" name="ingrediente" required>
+
+          <label for="cantidad">Cantidad Actual</label>
+          <input type="number" id="cantidad" name="cantidad" min="0" required>
+
+          <label for="unidad">Unidad Kg</label>
+          <input type="text" id="unidad" name="unidad" required>
+
+          <button type="submit">Guardar</button>
+
+        </form>
+
+        <a href="menu_inventario" class="volver">Volver a Gestion de Inventario</a>
+
+    </div>
+</body>
+
+</html>

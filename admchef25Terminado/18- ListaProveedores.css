@@ -1,0 +1,58 @@
+      body {
+
+            margin: 0;
+            background-image: url(ima5.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .proveedor-container {
+
+            background-color:green;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 40px rgba(0,0,0,0.3);
+            width: 700px;
+            text-align: center;
+        }
+
+        h2 {
+
+            color:black ;
+            margin-bottom: 20px;
+
+        }
+
+        table {
+
+            width: 100%;
+            border-collapse: collapse;
+
+        }
+
+        th, td {
+
+            padding: 10px;
+            border-bottom: 1px solid #06742b;
+
+        }
+
+        th {
+
+            background-color: white;
+            color:black;
+        }
+
+        .volver {
+
+            margin: 20px;
+            display: inline-block;
+            color: blue;
+            text-decoration: underline;
+            font-size: 14px;
+        }

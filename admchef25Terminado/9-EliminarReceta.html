@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+
+       <meta charset="UTF-8">
+       <title>Eliminar Receta</title>
+       <link href="9-EliminarReceta.css" rel="stylesheet">
+    
+    </head>
+
+    <body>
+
+        <div class="confirm-container">
+        
+            <h1>Eliminar Receta</h1>
+            <p>¿ Estas seguro de Eliminar la Receta<strong>Arroz con Pollo</strong>?</p>
+
+            <form action="/eliminar-receta" method="post">
+          
+               <input type="hiddent" name="receta_id" value="123"> <!--id receta--> 
+               <button type="submit" class="btn-eliminar">si, eliminar</button>
+               <a href="Recetas.html">
+                
+                <button type="button" class="btn-cancelar">Cancelar</button>
+
+                </a>
+        
+            </form>
+          
+               <a href="4-MenuPrincipal.html"> Volver</a>
+        
+        </div>
+
+
+    </body>
+</html>

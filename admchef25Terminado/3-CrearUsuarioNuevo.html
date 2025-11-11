@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+      
+      <meta charset="UTF-8">
+      <title>Craer Usuario Nuevo</title>
+      <link href="3-CrearUsuarioNuevo.css" rel="stylesheet">
+    
+    </head>
+      
+       <body>
+              <div class="form-wrapper">
+                <img src="logoChef.PNG" alt="logoChef" width="350">
+            
+                  <main>
+                        
+                       <h1>Crear Usuario Nuevo</h1>
+                 
+                 
+           
+                     <form action="/loginn" method="post">
+                  
+                       <label for="usuario">Nombre</label><br>
+                       <input type="text" id="usuario" name="usuario" required><br><br>
+ 
+                  
+                       <label for="Cedula">Cedula</label><br>
+                       <input type="text" id="Cedula" name="Cedula" required><br><br>
+                
+                  
+
+                  
+                       <label for="Correo">Correo</label><br>
+                       <input type="text" id="Correo" name="Correo" required><br><br>
+                
+                  
+
+                  
+                       <label for="Telefono">Telefono</label><br>
+                      <input type="text" id="Telefono" name="Telefono" required><br><br>
+                
+                  
+
+
+                  
+                      <label for="usuario">Usuario</label><br>
+                      <input type="text" id="usuario" name="usuario" required><br><br>
+                
+                  
+
+                  
+                      <label for="Contrasena">Contraseña</label><br>
+                      <input type="password" id="contrasena" name="contrasena" required><br><br>
+                
+                  
+
+                  
+                      <label for="Confirmar_Contrasena">Confirmar Contraseña</label><br>
+                      <input type="password" id="Confirmar_Contrasena" name="Confirmar_Contrasena" required><br><br>
+                
+                  
+
+                         <button type="submit">Crear Usuario Nuevo</button>
+           
+                    </form>
+
+                </main>
+
+                <script>
+
+                  document.getElementById("formCrearUsuario").addEventListener("submit", function(event) {
+                    event.preventDefault();
+
+                    const usuario = document.getElementById("nuevoUsuario");
+                    const contrasena = document.getElementById("nuevaContrasena").value;
+
+                    if (usuario && contrasena) {
+
+                      alert( "usuario creado exitosamente");
+                      window.location.href = MenuPrincipal.html;
+                    } else{
+                    }
+                  });
+                </script>
+
+
+            
+            
+            
+            
+            
+              </body>
+
+      
+
+       
+    </head>
+
+    
+
+</html>
